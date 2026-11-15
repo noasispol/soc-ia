@@ -1,0 +1,59 @@
+# =====================================================================
+# parametros.yaml · Horizonte Clínico / SOC-IA · Unidad piloto
+# Para reparametrizar con datos de Melipilla: edita SOLO este archivo
+# y vuelve a ejecutar los cuadernos 01 y 02. No hay que tocar código.
+# Al cambiar un valor, cambia también su fuente en el bloque "fuentes".
+#   ESTANDAR_PROVISORIO  = valor supuesto (aún sin dato de Melipilla)
+#   MELIPILLA_estimado   = lo estimó el CDT
+#   MELIPILLA_exacto     = dato medido o registrado por el CDT
+# =====================================================================
+
+meta:
+  unidad: Cardiovascular        # <- Planilla, hoja 1_Datos_generales
+  semilla: 42                   # misma semilla = mismo dataset (reproducible)
+  semanas: 12                   # ~3 meses de operación simulada
+  fecha_inicio: "2026-03-02"    # lunes de la primera semana simulada
+
+fuentes:                        # cambiar a MELIPILLA_* al reemplazar cada bloque
+  agenda: ESTANDAR_PROVISORIO
+  recintos: ESTANDAR_PROVISORIO
+  dotacion: ESTANDAR_PROVISORIO
+  tasas: ESTANDAR_PROVISORIO
+  demanda: ESTANDAR_PROVISORIO
+  duracion: ESTANDAR_PROVISORIO
+
+agenda:                         # <- Planilla, hoja 1_Datos_generales
+  bloque_min: 30
+  inicio: "08:00"
+  termino: "17:00"
+  colacion: ["13:00", "14:00"]
+  dias: [0, 1, 2, 3, 4]         # 0=lunes ... 4=viernes
+
+recintos:                       # <- Planilla, hojas 2_Recintos y 4_Prestaciones
+  # codigo = código INTERNO provisorio (reemplazar por el código de prestación de Melipilla)
+  - {id: R01, tipo: consulta_cardio,  codigo: PRE-CONS, prof_tipo: cardiologo,       dur_agendada: 20}
+  - {id: R02, tipo: ecocardiografia,  codigo: PRE-ECO,  prof_tipo: tecnologo_medico, dur_agendada: 30}
+  - {id: R03, tipo: holter,           codigo: PRE-HOL,  prof_tipo: tecnico,          dur_agendada: 30}
+  - {id: R04, tipo: prueba_esfuerzo,  codigo: PRE-ESF,  prof_tipo: enfermera,        dur_agendada: 30}
+
+dotacion:                       # <- Planilla, hoja 3_Dotacion (solo conteos, sin nombres)
+  cardiologo:       {codigo: CAR, n: 3, horas_sem: 22, solo_manana: 2}
+  tecnologo_medico: {codigo: TMD, n: 2, horas_sem: 33, solo_manana: 1}
+  tecnico:          {codigo: TEC, n: 2, horas_sem: 44, solo_manana: 1}
+  enfermera:        {codigo: ENF, n: 2, horas_sem: 44, solo_manana: 1}
+
+tasas:                          # probabilidades por profesional-día (y por bloque donde se indica)
+  licencia: 0.12                # proporción de profesional-días con licencia (Plan Maestro v3: ~12%)
+  licencia_persistencia: 0.70   # prob. de que la licencia continúe al día siguiente
+  pasantia: 0.08                # (Plan Maestro v3: ~8%)
+  ausentismo: 0.03              # otras ausencias no programadas
+  no_show_paciente: 0.12        # por bloque con paciente agendado
+  reprogramacion_institucional: 0.05   # por bloque con paciente agendado
+
+demanda:                        # prob. de que el bloque tenga paciente agendado
+  manana: 0.90                  # igual en ambas jornadas: hay lista de espera activa, por lo que
+  tarde: 0.90                   # la demanda NO explica el box vacío (lo explica la dotación)
+
+duracion:
+  media_factor: 1.15            # la duración real promedio es 15% sobre la agendada (supuesto)
+  sd: 0.20
