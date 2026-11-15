@@ -1,0 +1,10 @@
+ID_profesional,tipo_profesional,solo_manana,dias_contrato
+CAR01,cardiologo,1,0;2;3;4
+CAR02,cardiologo,1,0;1;2;3
+CAR03,cardiologo,0,2;3;4
+TMD01,tecnologo_medico,1,0;1;2;3;4
+TMD02,tecnologo_medico,0,1;2;3;4
+TEC01,tecnico,1,0;1;2;3;4
+TEC02,tecnico,0,0;1;2;3;4
+ENF01,enfermera,1,0;1;2;3;4
+ENF02,enfermera,0,0;1;2;3;4

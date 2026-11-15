@@ -1,0 +1,4 @@
+﻿escenario,cobertura_%,ocupacion_esperada_%,horas_box_con_profesional_mes,horas_recuperadas_mes_vs_base,ocupacion_ganada_pp_vs_base
+E0 · Base (simulado),83.18,62.58,578.25,0.0,0.0
+E1 · Reubicar horas en el día,85.21,64.11,592.37,14.12,1.53
+E2 · Reubicar días y horas,88.39,66.5,614.46,36.21,3.92
