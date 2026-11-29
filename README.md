@@ -32,16 +32,20 @@ institucionales.
 | `ceaa_dataset.csv` | Dataset sintético de operación semanal de boxes |
 | `01_dataset_CEAA.ipynb` | Generación del dataset sintético |
 | `02_EDA_CEAA.ipynb` | Análisis exploratorio (ocupación, subutilización, brechas) |
-`g1` a `g11` (.png) | Gráficos generados por el EDA (en la raíz; se ordenarán en la Fase 4)
+`g1` a `g14` (.png) | Gráficos del EDA (g1–g9), del optimizador (g10–g11) y de la simulación (g12–g14); en la raíz, se ordenarán en la Fase 4 |
 | `profesionales.csv`, `asistencia_profesional_dia.csv` | Dotación y asistencia por profesional y día (sintéticos); insumo del optimizador |
 | `03_Optimizador_CEAA.ipynb` | Optimizador MILP de turnos (SciPy/HiGHS), con verificación cruzada en PuLP/CBC |
 | `plan_semana1_E2.csv`, `resultados_fase2.csv`, `verificacion_scipy_vs_pulp.csv` | Resultados del optimizador |
+| `04_SimPy_escenarios_CEAA.ipynb`| Simulación de eventos discretos (SimPy) de 4 políticas × 4 escenarios |
+| `resultados_fase2B.csv`, `replicas_fase2B.csv`, `sensibilidad_fase2B.csv` | resultados de la simulación |
+| `metadata_dataset.json` | metadatos del dataset (lo leen los cuadernos 02 y 04) |
+| `Orden de ejecución en Google Colab 01 → 02 → 03 → 04` | Requiere montar la carpeta HORIZONTE_CLINICO de Google Drive. Todos los resultados usan datos sintéticos y parámetros provisorios |
 
 ## Hoja de ruta
 
 - [x] Fase 1: dataset sintético y EDA
-- [x] Fase 2A: optimizador MILP (PuLP)
-- [ ] Fase 2B: simulación de escenarios (SimPy)
+- [x] Fase 2A: optimizador MILP (SciPy/HiGHS, verificado con PuLP)
+- [x] Fase 2B: simulación de escenarios (SimPy)
 - [ ] Fase 3: clasificador de brecha y regresor de horas (con SHAP)
 - [ ] Fase 4: aplicación Streamlit
 - [ ] Fase 5: validación
