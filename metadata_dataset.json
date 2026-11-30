@@ -1,0 +1,15 @@
+{
+  "generado": "2026-11-15T17:16:02",
+  "filas": 3840,
+  "provisorio": true,
+  "fuentes": {
+    "agenda": "ESTANDAR_PROVISORIO",
+    "recintos": "ESTANDAR_PROVISORIO",
+    "dotacion": "ESTANDAR_PROVISORIO",
+    "tasas": "ESTANDAR_PROVISORIO",
+    "demanda": "ESTANDAR_PROVISORIO",
+    "duracion": "ESTANDAR_PROVISORIO"
+  },
+  "semilla": 42,
+  "unidad": "Cardiovascular"
+}

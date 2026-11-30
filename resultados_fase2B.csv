@@ -1,0 +1,17 @@
+﻿escenario,politica,ocupacion_%_media,ocupacion_%_ic95,cobertura_%_media,cobertura_%_ic95,atendidos_sem_media,atendidos_sem_ic95,espera_media_min_media,espera_media_min_ic95,sin_profesional_sem_media,sin_profesional_sem_ic95,abandono_sem_media,abandono_sem_ic95,sobretiempo_h_sem_media,sobretiempo_h_sem_ic95,reajustes_sem_media,reajustes_sem_ic95
+S1 · Operación normal,P0 · Calendario actual,64.115,1.294,86.969,1.701,205.167,4.14,5.026,0.156,12.433,3.013,4.1,0.473,4.187,0.342,0.0,0.0
+S1 · Operación normal,P1 · Plan semanal (sin ver sorpresas),61.948,1.828,83.99,2.704,198.233,5.85,4.714,0.158,30.1,6.189,3.683,0.439,4.318,0.336,0.0,0.0
+S1 · Operación normal,P2 · Plan + reajuste diario,67.068,1.182,90.917,1.672,214.617,3.781,4.8,0.157,13.583,3.331,4.067,0.464,4.418,0.346,28.867,1.352
+S1 · Operación normal,P3 · Techo (ausencias conocidas),67.594,1.272,91.521,1.725,216.3,4.072,4.757,0.16,0.1,0.115,4.067,0.449,4.562,0.349,0.0,0.0
+S2 · Dos bajas simultáneas,P0 · Calendario actual,62.516,1.283,84.771,1.773,200.05,4.107,5.154,0.162,17.55,2.992,4.1,0.473,4.186,0.342,0.0,0.0
+S2 · Dos bajas simultáneas,P1 · Plan semanal (sin ver sorpresas),59.349,1.871,80.516,2.61,189.917,5.988,4.912,0.167,38.333,5.851,3.65,0.459,4.3,0.346,0.0,0.0
+S2 · Dos bajas simultáneas,P2 · Plan + reajuste diario,64.661,1.289,87.771,1.68,206.917,4.124,4.971,0.163,21.183,3.187,4.083,0.47,4.402,0.364,27.583,1.487
+S2 · Dos bajas simultáneas,P3 · Techo (ausencias conocidas),65.469,1.442,88.656,1.931,209.5,4.613,4.903,0.176,0.1,0.115,4.083,0.47,4.531,0.373,0.0,0.0
+S3 · Ausentismo máximo,P0 · Calendario actual,57.901,1.797,78.385,2.739,185.283,5.751,5.042,0.158,33.367,6.611,3.733,0.484,3.742,0.302,0.0,0.0
+S3 · Ausentismo máximo,P1 · Plan semanal (sin ver sorpresas),53.25,2.515,72.214,3.685,170.4,8.048,4.622,0.205,59.133,9.264,3.183,0.495,3.814,0.246,0.0,0.0
+S3 · Ausentismo máximo,P2 · Plan + reajuste diario,61.005,1.47,82.583,2.426,195.217,4.703,4.793,0.152,34.033,5.661,3.733,0.498,3.934,0.301,25.05,1.785
+S3 · Ausentismo máximo,P3 · Techo (ausencias conocidas),60.938,1.856,82.5,2.91,195.0,5.94,4.712,0.202,0.1,0.115,3.7,0.442,4.177,0.304,0.0,0.0
+S4 · Dos bajas + reemplazo,P0 · Calendario actual,63.63,1.378,86.281,1.683,203.617,4.41,5.064,0.152,14.383,2.875,4.1,0.473,4.188,0.341,0.0,0.0
+S4 · Dos bajas + reemplazo,P1 · Plan semanal (sin ver sorpresas),59.849,2.014,81.052,2.843,191.517,6.444,4.909,0.158,36.933,6.426,3.817,0.475,4.266,0.335,0.0,0.0
+S4 · Dos bajas + reemplazo,P2 · Plan + reajuste diario,66.896,1.461,90.708,1.633,214.067,4.674,4.798,0.152,14.3,3.408,4.183,0.436,4.367,0.357,30.033,1.367
+S4 · Dos bajas + reemplazo,P3 · Techo (ausencias conocidas),67.302,1.475,91.125,1.714,215.367,4.719,4.775,0.153,0.1,0.115,4.083,0.464,4.551,0.368,0.0,0.0
