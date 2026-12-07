@@ -47,7 +47,7 @@ tasas:                          # probabilidades por profesional-día (y por blo
   licencia_persistencia: 0.70   # prob. de que la licencia continúe al día siguiente
   pasantia: 0.08                # (Plan Maestro v3: ~8%)
   ausentismo: 0.03              # otras ausencias no programadas
-  no_show_paciente: 0.12        # por bloque con paciente agendado
+  no_show_paciente: 0.09        # por bloque con paciente agendado
   reprogramacion_institucional: 0.05   # por bloque con paciente agendado
 
 demanda:                        # prob. de que el bloque tenga paciente agendado
