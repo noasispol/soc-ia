@@ -1,0 +1,17 @@
+columna,descripcion
+fecha,Fecha del bloque (dato simulado)
+semana,N.º de semana simulada (1..N)
+dia_semana,Lun a Vie
+bloque_horario,Hora de inicio del bloque (hh:mm)
+jornada,manana (antes de la colación) o tarde
+ID_recinto,Identificador interno del recinto
+tipo_recinto,"consulta_cardio, ecocardiografia, holter, prueba_esfuerzo"
+ID_profesional,Identificador pseudónimo del profesional asignado al bloque (vacío si no había)
+tipo_profesional,Tipo de profesional requerido por el recinto
+codigo_prestacion,Código INTERNO provisorio de la prestación
+duracion_agendada_min,Duración agendada de la prestación (min)
+duracion_real_min,Duración real (min); vacío si el bloque no se realizó
+estado_bloque,"realizado, no_realizado o reprogramado"
+causa_no_uso,"ninguna, licencia, pasantia, ausentismo, concentracion_manana, sin_profesional_programado, sin_paciente_agendado, no_show_paciente, reprogramacion_institucional"
+prof_disponibles,Profesionales del tipo requerido presentes y programados en ese bloque
+prof_sin_box,"Profesionales presentes que no tienen recinto en ese bloque (prof_disponibles - 1, mínimo 0)"
